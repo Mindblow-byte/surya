@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcomeeee!!!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOGIN SECTION -->
+<div id="loginSection" class="login-body">
+    <div class="login-wrap">
+        <div class="login-card">
+            <h1 class="login-title">🔐</h1>
+            <p class="login-sub">WELCOME!!!!!</p>
+
+            <div id="loginError" class="alert-error" style="display: none;"></div>
+
+            <form id="loginForm">
+                <label>User ID</label>
+                <input type="text" id="userId" required placeholder="Enter your ID">
+                <label>Password</label>
+                <input type="password" id="password" required placeholder="Enter your Password">
+                <button type="submit" class="btn-neon">Login →</button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN SECTION -->
+<div id="mainSection" style="display: none;">
+    <header class="site-header">
+        <div class="brand">🎓 5th Sem • Class Hub</div>
+        <nav class="main-nav">
+            <a href="#" class="active">Videos</a>
+            <a href="notes.html">Notes</a>
+            <span class="user-chip" id="userNameDisplay">👤 User</span>
+            <a href="#" class="btn-logout" onclick="logout()">Logout</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="page-title">📹 Class Recordings</h1>
+        <p class="page-sub">Choose a subject → open a module → watch a class.</p>
+
+        <!-- এখানে JavaScript দিয়ে কার্ডগুলো তৈরি হবে -->
+        <div class="grid subjects-grid" id="subjectsGrid"></div>
+
+        <!-- প্যানেলগুলো -->
+        <div id="modulePanel" class="panel hidden"></div>
+        <div id="videoPanel" class="panel hidden"></div>
+    </main>
+</div>
+
+<!-- JavaScript ফাইল লিংক -->
+<script src="app.js"></script>
+</body>
+</html>

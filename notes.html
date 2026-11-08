@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes • 5th Sem</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        // সিকিউরিটি চেক (লগইন করা আছে কিনা)
+        if(localStorage.getItem('isLoggedIn') !== 'true') {
+            window.location.href = 'index.html';
+        }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">🎓 5th Sem • Class Hub</div>
+        <nav class="main-nav">
+            <a href="index.html">Videos</a>
+            <a href="#" class="active">Notes</a>
+            <span class="user-chip" id="userNameDisplay">👤 User</span>
+            <a href="#" class="btn-logout" onclick="logout()">Logout</a>
+        </nav>
+    </header>
+
+    <main class="container notes-page">
+        <h1 class="page-title">📚 Notes Library</h1>
+        <p class="page-sub">View or download any note PDF.</p>
+
+        <div class="grid subjects-grid" id="notesSubjectsGrid"></div>
+
+        <div id="modulePanel" class="panel hidden"></div>
+        <div id="pdfPanel" class="panel hidden"></div>
+    </main>
+
+    <script src="app.js"></script>
+    <script>
+        // পেজ লোড হলে ইউজারের নাম দেখাবে
+        document.getElementById('userNameDisplay').innerText = '👤 ' + localStorage.getItem('userName');
+        if (typeof initNotes === 'function') initNotes();
+    </script>
+</body>
+</html>
