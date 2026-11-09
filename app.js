@@ -123,17 +123,85 @@ const videoData = {
 
 const notesData = {
     'JAVA': {
-        'Module 1: Basics': [
-            ['Java Basics Notes', 'java/notes1.pdf']
+        'MODULE 1 FULL NOTES': [
+            ['Java M1 Notes', 'java/M1.pdf']
+        ],
+        'MODULE 2 FULL NOTES': [
+            ['Java M2 Notes', 'java/M2.pdf']
+        ],
+        'MODULE 3,4,6 FULL NOTES': [
+            ['Java M3,4,6 Notes', 'java/M3,4,6.pdf']
+        ],
+        'MODULE 5 FULL NOTES': [
+            ['Java M5 Notes', 'java/M5.pdf']
+        ],
+        'MODULE 7 FULL NOTES': [
+            ['Java M7 Notes', 'java/M7.pdf']
         ]
     },
     'PHP': {
-        'Module 1: Fundamentals': [
-            ['PHP Notes', 'php/notes1.pdf']
+        'Module 1 FULL NOTES': [
+            ['PHP Notes', 'php/M11.pdf']
+        ],
+        'Module 2 FULL NOTES': [
+            ['PHP Notes', 'php/M2.pdf']
+        ],
+        'Module 3 FULL NOTES': [
+            ['PHP Notes', 'php/M3.pdf']
+        ],
+        'Module 4 FULL NOTES': [
+            ['PHP Notes', 'php/M4.pdf']
+        ],
+        'Module 5 FULL NOTES': [
+            ['PHP Notes', 'php/M5.pdf']
+        ],
+        'Module 6 FULL NOTES': [
+            ['PHP Notes', 'php/M6.pdf']
         ]
-    }
-};
+    },
 
+    'finance': {
+        'Chapter 1 FULL NOTES': [
+            ['Finance Notes', 'finance/M1.pdf']
+        ],
+        'Chapter 2 FULL NOTES': [
+            ['Finance Notes', 'finance/M2.pdf']
+        ],
+        'Chapter 3 FULL NOTES': [
+            ['Finance Notes', 'finance/M3.pdf']
+        ],
+        'Chapter 4 FULL NOTES': [
+            ['Finance Notes', 'finance/M4.pdf']
+        ],
+        'Chapter 5 FULL NOTES': [
+            ['Finance Notes', 'finance/M5.pdf']
+        ],
+        'Chapter 6 FULL NOTES': [
+            ['Finance Notes', 'finance/M6.pdf']
+        ],
+        'Chapter 7 FULL NOTES': [
+            ['Finance Notes', 'finance/M7.pdf']
+        ],
+    },
+
+    'Entrepreneurship': {
+        'Chapter 1 FULL NOTES': [
+            ['Entrepreneurship Notes', 'entrepreneurship/M1.pdf']
+        ],
+        'Chapter 2 FULL NOTES': [
+            ['Entrepreneurship Notes', 'entrepreneurship/M2.pdf']
+        ],
+        'Chapter 3 FULL NOTES': [
+            ['Entrepreneurship Notes', 'entrepreneurship/M3.pdf']
+        ],
+        'Chapter 4 FULL NOTES': [
+            ['Entrepreneurship Notes', 'entrepreneurship/M4.pdf']
+        ],
+        'Chapter 5 FULL NOTES': [
+            ['Entrepreneurship Notes', 'entrepreneurship/M5.pdf']
+        ]
+    },
+};
 /* ================= LOGIN LOGIC ================= */
 const VALID_ID = "student1";
 const VALID_PASS = "admin123";
