@@ -87,7 +87,9 @@ const videoData = {
            'Chapter 4 - Numerical Full': [
             ['Chapter 4 - Numerical Full', 'finance/chp4_full.mp4', '1h 05m']
         ],
-
+           'Chapter 5&6- Numerical Full': [
+            ['Chapter 5&6- Numerical Full', 'finance/Chp5 & 6_full.mp4', '1h 05m']
+        ],
        // 'Class 2 - Chapter 1': [
            // ['Class 2 - Chapter 1', 'finance/.mp4', '1h 05m']
        // ],
