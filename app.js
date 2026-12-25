@@ -62,33 +62,56 @@ const videoData = {
         ]
     },
     'finance': {
-        'Class 1 - Chapter 1': [
-            ['Class 1 - Chapter 1', 'finance/class1.mp4', '1h 05m']
+        
+        'Chapter 1_Numerical Part 1': [
+            ['Chapter 1_Numerical Part 1', 'finance/chp1_p1.mp4', '1h 05m']
         ],
-        'Class 2 - Chapter 1': [
-            ['Class 2 - Chapter 1', 'finance/class2.mp4', '1h 05m']
+        'Chapter 1_Numerical Part 2': [
+            ['Chapter 1_Numerical Part 2', 'finance/chp1_p2.mp4', '1h 05m']
         ],
-        'Class 3 - Chapter 1': [
-            ['Class 3 - Chapter 1', 'finance/class3.mp4', '1h 05m']
+        'Chapter 1_Numerical Part 3': [
+            ['Chapter 1_Numerical Part 3', 'finance/chp1_p3.mp4', '1h 05m']
         ],
-        'Class 4 - Chapter 1_Numerical Part 1': [
-            ['Class 4 - Chapter 1_Numerical Part 1', 'finance/class4.mp4', '1h 05m']
+        'Chapter 2_Numerical Part 1': [
+            ['Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
         ],
-        'Class 5 - Chapter 1_Numerical Part 2': [
-            ['Class 5 - Chapter 1_Numerical Part 2', 'finance/class5.mp4', '1h 05m']
+         'Chapter 2_Numerical Part 2': [
+            ['Chapter 2_Numerical Part 2', 'finance/chp2_p2.mp4', '1h 05m']
         ],
-        'Class 6 - Chapter 1_Numerical Part 3': [
-            ['Class 6 - Chapter 1_Numerical Part 3', 'finance/class6.mp4', '1h 05m']
+         'Chapter 2_Numerical Part 3': [
+            ['Chapter 2_Numerical Part 3', 'finance/chp2_p3.mp4', '1h 05m']
         ],
-        'Class 7 - Chapter 2': [
-            ['Class 7 - Chapter 2', 'finance/class7.mp4', '1h 05m']
+         'Chapter 3 - Numerical Full': [
+            ['Chapter 3 - Numerical Full', 'finance/chp3_full.mp4', '1h 05m']
         ],
-        'Class 8 - Chapter 2': [
-            ['Class 8 - Chapter 2', 'finance/class8.mp4', '1h 05m']
+           'Chapter 4 - Numerical Full': [
+            ['Chapter 4 - Numerical Full', 'finance/chp4_full.mp4', '1h 05m']
         ],
-        'Class 9 - Chapter 2_Numerical Part 1': [
-            ['Class 9 - Chapter 2_Numerical Part 1', 'finance/class9.mp4', '1h 05m']
-        ]
+
+       // 'Class 2 - Chapter 1': [
+           // ['Class 2 - Chapter 1', 'finance/.mp4', '1h 05m']
+       // ],
+       // 'Class 3 - Chapter 1': [
+           // ['Class 3 - Chapter 1', 'finance/.mp4', '1h 05m']
+        //],
+       // 'Class 4 - Chapter 1_Numerical Part 1': [
+          //  ['Class 4 - Chapter 1_Numerical Part 1', 'finance/.mp4', '1h 05m']
+      // ],
+       // 'Class 5 - Chapter 1_Numerical Part 2': [
+           // ['Class 5 - Chapter 1_Numerical Part 2', 'finance/.mp4', '1h 05m']
+      //  ],
+       //'Class 6 - Chapter 1_Numerical Part 3': [
+          //  ['Class 6 - Chapter 1_Numerical Part 3', 'finance/.mp4', '1h 05m']
+       // ],
+       // 'Class 7 - Chapter 2': [
+       //     ['Class 7 - Chapter 2', 'finance/.mp4', '1h 05m']
+      //  ],
+       // 'Class 8 - Chapter 2': [
+      //      ['Class 8 - Chapter 2', 'finance/.mp4', '1h 05m']
+       // ],
+       // 'Class 9 - Chapter 2_Numerical Part 1': [
+      //      ['Class 9 - Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
+      //  ]
     },
     'Entrepreneurship': {
         'Chapter 1 - Class 1': [
@@ -123,41 +146,41 @@ const videoData = {
 
 const notesData = {
     'JAVA': {
-        'MODULE 1 FULL NOTES': [
-            ['Java M1 Notes', 'java/M1.pdf']
+        'MAKAUT MODULE SET1': [
+            ['Java', 'java/M1.pdf']
         ],
-        'MODULE 2 FULL NOTES': [
-            ['Java M2 Notes', 'java/M2.pdf']
+        'MAKAUT MODULE SET2': [
+            ['Java', 'java/M2.pdf']
         ],
-        'MODULE 3,4,6 FULL NOTES': [
-            ['Java M3,4,6 Notes', 'java/M3,4,6.pdf']
+        'JAVA impt questions by online tution': [
+            ['Java', 'java/M3.pdf']
         ],
-        'MODULE 5 FULL NOTES': [
-            ['Java M5 Notes', 'java/M5.pdf']
+        'JAVA MAKAUT QN&ANS [ jegulo print hard copy tae neii]': [
+            ['Java', 'java/M4.pdf']
         ],
-        'MODULE 7 FULL NOTES': [
-            ['Java M7 Notes', 'java/M7.pdf']
-        ]
+         'JAVA ALL QUESTIONS AND ANS [ jetar print hard copy ache seta]': [
+            ['Java', 'java/Java_NOTES.pdf']
+        ],
+    
     },
+
     'PHP': {
-        'Module 1 FULL NOTES': [
-            ['PHP Notes', 'php/M11.pdf']
+        'MAKAUT MODULE SET1': [
+            ['PHP', 'php/M1.pdf']
         ],
-        'Module 2 FULL NOTES': [
-            ['PHP Notes', 'php/M2.pdf']
+        'MAKAUT MODULE SET2': [
+            ['PHP', 'php/M2.pdf']
         ],
-        'Module 3 FULL NOTES': [
-            ['PHP Notes', 'php/M3.pdf']
+        'PHP impt questions by online tution': [
+            ['PHP', 'php/M3.pdf']
         ],
-        'Module 4 FULL NOTES': [
-            ['PHP Notes', 'php/M4.pdf']
+        'PHP MAKAUT QN&ANS [ jegulo print hard copy tae neii]': [
+            ['PHP', 'php/M4.pdf']
         ],
-        'Module 5 FULL NOTES': [
-            ['PHP Notes', 'php/M5.pdf']
+         'PHP ALL QUESTIONS AND ANS [ jetar print hard copy ache seta]': [
+            ['PHP', 'php/PHPNOTES.pdf']
         ],
-        'Module 6 FULL NOTES': [
-            ['PHP Notes', 'php/M6.pdf']
-        ]
+    
     },
 
     'finance': {
