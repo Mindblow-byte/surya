@@ -90,6 +90,7 @@ const videoData = {
            'Chapter 5&6- Numerical Full': [
             ['Chapter 5&6- Numerical Full', 'finance/Chp5&6_full.mp4', '1h 05m']
         ],
+    },
        // 'Class 2 - Chapter 1': [
            // ['Class 2 - Chapter 1', 'finance/.mp4', '1h 05m']
        // ],
@@ -114,7 +115,7 @@ const videoData = {
        // 'Class 9 - Chapter 2_Numerical Part 1': [
       //      ['Class 9 - Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
       //  ]
-    },
+    
     'Entrepreneurship': {
         'Chapter 1 - Class 1': [
             ['Chapter 1 - Class 1', 'entrepreneurship/module1.mp4', '1h 05m']
