@@ -78,7 +78,7 @@ const videoData = {
             ['Finance chp1 full অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M1_math.pdf']
         ],
         'Chapter 2_Numerical Part 1': [
-            ['Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
+            ['Chapter 2_Numerical Part 1', 'finance/chp2_p1.mp4', '1h 05m']
         ],
          'Chapter 2_Numerical Part 2': [
             ['Chapter 2_Numerical Part 2', 'finance/chp2_p2.mp4', '1h 05m']
