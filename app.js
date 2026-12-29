@@ -337,17 +337,32 @@ function loadVideos(subj, mod) {
         vidPanel.classList.remove('hidden');
         let html = `<h2 class="panel-title">🎬 ${mod}</h2><div class="grid">`;
         videoData[subj][mod].forEach(v => {
-            html += `
+            const url = `videos/${v[1]}`;
+
+            if (v[1].toLowerCase().endsWith('.pdf')) {
+                // PDF হলে View / Download বাটন দেখাবে
+                html += `
+                <div class="card pdf-card">
+                    <span class="pdf-icon">📕</span>
+                    <h4>${v[0]}</h4>
+                    <div class="pdf-actions">
+                        <a href="${url}" target="_blank" class="btn-neon small">👁 View</a>
+                        <a href="${url}" download class="btn-outline small">⬇ Download</a>
+                    </div>
+                </div>`;
+            } else {
+                // ভিডিও হলে প্লেয়ার দেখাবে
+                html += `
                 <div class="card video-card">
                     <video controls preload="metadata">
-                        <!-- এখানে uploads/videos এর বদলে শুধু videos দেওয়া হলো -->
-                        <source src="videos/${v[1]}" type="video/mp4">
+                        <source src="${url}" type="video/mp4">
                     </video>
                     <div class="video-info">
                         <h4>${v[0]}</h4>
                         <span class="badge">⏱ ${v[2]}</span>
                     </div>
                 </div>`;
+            }
         });
         html += `</div>`;
         vidPanel.innerHTML = html;
