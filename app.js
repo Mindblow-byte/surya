@@ -73,6 +73,10 @@ const videoData = {
         'Chapter 1_Numerical Part 3': [
             ['Chapter 1_Numerical Part 3', 'finance/chp1_p3.mp4', '1h 05m']
         ],
+        
+        'Chapter 1 FULL_অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ': [
+            ['Finance chp1 full অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M1_math.pdf']
+        ],
         'Chapter 2_Numerical Part 1': [
             ['Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
         ],
@@ -85,8 +89,14 @@ const videoData = {
          'Chapter 3 - Numerical Full': [
             ['Chapter 3 - Numerical Full', 'finance/chp3_full.mp4', '1h 05m']
         ],
+        'Chapter 3 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ': [
+            ['Finance chp3 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M3_math.pdf']
+        ],
            'Chapter 4 - Numerical Full': [
             ['Chapter 4 - Numerical Full', 'finance/chp4_full.mp4', '1h 05m']
+        ],
+        'Chapter 4 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ': [
+            ['Finance chp4 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M4_math.pdf']
         ],
            'Chapter 5&6- Numerical Full': [
             ['Chapter 5&6- Numerical Full', 'finance/full.mp4', '1h 05m']
