@@ -93,39 +93,15 @@ const videoData = {
             ['Finance chp3 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M3_math.pdf']
         ],
            'Chapter 4 - Numerical Full': [
-            ['Chapter 4 - Numerical Full', 'finance/chp4_full.mp4', '1h 05m']
+            ['Chapter 4 - Numerical Full', 'finance/chp4.mp4', '1h 05m']
         ],
         'Chapter 4 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ': [
             ['Finance chp4 অঙ্ক বাংলায় বোঝানো আছে এই PDF -এ', 'finance/M4_math.pdf']
         ],
            'Chapter 5&6- Numerical Full': [
-            ['Chapter 5&6- Numerical Full', 'finance/full.mp4', '1h 05m']
+            ['Chapter 5&6- Numerical Full', 'finance/5_6.mp4', '1h 05m']
         ],
     },
-       // 'Class 2 - Chapter 1': [
-           // ['Class 2 - Chapter 1', 'finance/.mp4', '1h 05m']
-       // ],
-       // 'Class 3 - Chapter 1': [
-           // ['Class 3 - Chapter 1', 'finance/.mp4', '1h 05m']
-        //],
-       // 'Class 4 - Chapter 1_Numerical Part 1': [
-          //  ['Class 4 - Chapter 1_Numerical Part 1', 'finance/.mp4', '1h 05m']
-      // ],
-       // 'Class 5 - Chapter 1_Numerical Part 2': [
-           // ['Class 5 - Chapter 1_Numerical Part 2', 'finance/.mp4', '1h 05m']
-      //  ],
-       //'Class 6 - Chapter 1_Numerical Part 3': [
-          //  ['Class 6 - Chapter 1_Numerical Part 3', 'finance/.mp4', '1h 05m']
-       // ],
-       // 'Class 7 - Chapter 2': [
-       //     ['Class 7 - Chapter 2', 'finance/.mp4', '1h 05m']
-      //  ],
-       // 'Class 8 - Chapter 2': [
-      //      ['Class 8 - Chapter 2', 'finance/.mp4', '1h 05m']
-       // ],
-       // 'Class 9 - Chapter 2_Numerical Part 1': [
-      //      ['Class 9 - Chapter 2_Numerical Part 1', 'finance/.mp4', '1h 05m']
-      //  ]
     
     'Entrepreneurship': {
         'Chapter 1 - Class 1': [
